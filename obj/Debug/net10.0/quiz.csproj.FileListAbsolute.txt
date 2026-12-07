@@ -1,0 +1,15 @@
+E:\ProjectsCs\quiz\quiz\bin\Debug\net10.0\quiz.exe
+E:\ProjectsCs\quiz\quiz\bin\Debug\net10.0\quiz.deps.json
+E:\ProjectsCs\quiz\quiz\bin\Debug\net10.0\quiz.runtimeconfig.json
+E:\ProjectsCs\quiz\quiz\bin\Debug\net10.0\quiz.dll
+E:\ProjectsCs\quiz\quiz\bin\Debug\net10.0\quiz.pdb
+E:\ProjectsCs\quiz\quiz\obj\Debug\net10.0\quiz.GeneratedMSBuildEditorConfig.editorconfig
+E:\ProjectsCs\quiz\quiz\obj\Debug\net10.0\quiz.AssemblyInfoInputs.cache
+E:\ProjectsCs\quiz\quiz\obj\Debug\net10.0\quiz.AssemblyInfo.cs
+E:\ProjectsCs\quiz\quiz\obj\Debug\net10.0\quiz.csproj.CoreCompileInputs.cache
+E:\ProjectsCs\quiz\quiz\obj\Debug\net10.0\quiz.dll
+E:\ProjectsCs\quiz\quiz\obj\Debug\net10.0\refint\quiz.dll
+E:\ProjectsCs\quiz\quiz\obj\Debug\net10.0\quiz.pdb
+E:\ProjectsCs\quiz\quiz\obj\Debug\net10.0\quiz.genruntimeconfig.cache
+E:\ProjectsCs\quiz\quiz\obj\Debug\net10.0\ref\quiz.dll
+E:\ProjectsCs\quiz\quiz\obj\Debug\net10.0\quiz.csproj.Up2Date
